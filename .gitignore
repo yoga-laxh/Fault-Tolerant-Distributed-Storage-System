@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyd
+*.pdb
+
+# Virtual environments
+venv/
+.env/
+.venv/
+.env.bak/
+
+# Node data + storage engine files
+data/
+node*/data/
+*.log
+*.snapshot
+wal.log
+*.db
+*.rdb
+
+# Cache + temp files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
